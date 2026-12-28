@@ -1,6 +1,8 @@
-# Instalation/Run
+# Python Runner
 
-* Install Python. General way can be by downloading from [Python Official Website](https://www.python.org/downloads/).
-* If using Windows make sure the location of Python interpreter is included in the PATH environment variable. See Python Docs on [Setting environment variables](https://docs.python.org/3/using/windows.html#excursus-setting-environment-variables).
-* You need to use your own input file. Rename it like **inputX.txt**, where X stands for the day of the puzzle.
-* Open the terminal inside this folder and run "**python main.py**".
+**The runner does not work as committed.** `main.py` tries to convert both inputs to integers, but `puzzle_2_1.py` expects strings. The runner also calls `solve` in `puzzle_2_2.py`, which is empty.
+
+With `src/2018/Python` as the working directory, `main.py` reads both files from `src/2018`.
+
+* `../input1.txt`
+* `../input2.txt`

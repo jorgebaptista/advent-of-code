@@ -21,4 +21,7 @@ You can check the official Avent of Code 2024 event [here](https://adventofcode.
 
 Get your own input files in [advent of code 2024](https://adventofcode.com/2024).
 
-The code reads input files in this folder with name: `inputX.txt`, where X stands for the day of the puzzle.
+Use `src/2024/cpp` as the working directory. Both programs read files from `src/2024`.
+
+* Day 1 reads `../input1.txt`.
+* Day 2 reads `../test.txt`.
